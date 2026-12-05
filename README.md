@@ -1,4 +1,6 @@
-# Assignment 03: MLOps AI Agent
+<p align="center"><img src="docs/assets/portfolio-banner.svg" alt="MLOps AI Agent — REPRODUCIBLE ML WORKFLOWS" width="100%"></p>
+
+# MLOps AI Agent — Academic Project
 
 A Python agent integrating **DVC, MLflow, Airflow 3 and Kubernetes** with structured
 planning, evidence-based answers and explicit write authorization.
